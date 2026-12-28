@@ -1,0 +1,714 @@
+{
+  "schema_version": "1.0",
+  "feed_id": "daily-intel-20261228-1022",
+  "generated_at": "2026-12-28T10:22:54+09:00",
+  "valid_until": "2026-12-29T10:22:54+09:00",
+  "source": {
+    "name": "daily-intel",
+    "model": "claude-opus-5-6",
+    "run_id": "session_01UJrYBibprYgvGPyY6kezTP",
+    "expected_interval_hours": 24
+  },
+  "market": {
+    "regime": "neutral",
+    "score": -13,
+    "confidence": 0.5,
+    "summary": "BTCは4.9万ドル台後半と週6%ほど反発したが、5万ドルを定着できていない。12/24の米ビットコインETFは2.8億ドルの流入で、今夜から米国の取引が再開する。一方、FRBの追加利上げ観測、米10年債の5%台、ホルムズ海峡の混乱が重しで、恐怖強欲指数は13〜16と極度の恐怖が続く。方向感は乏しく、やや下向き寄りの中立と判断。年末の薄商いによる急変動と、12/31午前4時のFOMC議事要旨に注意。"
+  },
+  "factors": [
+    {
+      "id": "macro-fed-hike-bias-202612",
+      "category": "macro",
+      "title": "FRBが12/9に利上げ（4.00〜4.25%）、1月追加利上げ観測と米10年債5%台が重し",
+      "impact": -30,
+      "confidence": 0.6,
+      "weight": 0.35,
+      "scope": [
+        "*"
+      ],
+      "valid_until": "2026-12-31T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "FOMC Meeting calendars, statements, and minutes",
+          "url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "published_at": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "title": "December Jobs Report 2026: Friday, January 8, 2027",
+          "url": "https://www.regardsofwallstreet.com/news/december-jobs-report-2026-january-8-date-forecast",
+          "published_at": "2026-12-14T07:35:00+09:00"
+        },
+        {
+          "title": "Week in Review, Dec 20: Dec 27, 2026",
+          "url": "https://marketintellabs.com/library/briefings/week-in-review-2026-12-27",
+          "published_at": "2026-12-28T03:46:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "geo-us-iran-hormuz-202612",
+      "category": "geopolitics",
+      "title": "ホルムズ海峡の通航停滞とタンカー被害が継続、米イラン停戦は見通せず",
+      "impact": -25,
+      "confidence": 0.5,
+      "weight": 0.25,
+      "scope": [
+        "*"
+      ],
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "Hormuz Disruption Persists as Ceasefire Prospects Remain Uncertain",
+          "url": "https://unishka.substack.com/p/hormuz-disruption-persists-as-ceasefire",
+          "published_at": "2026-12-26T00:00:00+09:00"
+        },
+        {
+          "title": "26Dec2026 - Geopolitical Intelligence",
+          "url": "https://martyau79.substack.com/p/26dec2026-geopolitical-intelligence",
+          "published_at": "2026-12-26T00:00:00+09:00"
+        },
+        {
+          "title": "Week in Review, Dec 20: Dec 27, 2026",
+          "url": "https://marketintellabs.com/library/briefings/week-in-review-2026-12-27",
+          "published_at": "2026-12-28T03:46:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "macro-boj-hike-yen-202612",
+      "category": "macro",
+      "title": "日銀が政策金利を1.5%程度へ引き上げ、1ドル=161円台で介入警戒（急な円高は円建て価格の下押し）",
+      "impact": -12,
+      "confidence": 0.5,
+      "weight": 0.15,
+      "scope": [
+        "*"
+      ],
+      "valid_until": "2026-12-31T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "日銀金融政策決定会合（2026年12月）～政策金利を1.5％程度へ引き上げ",
+          "url": "https://gentosha-go.com/articles/-/85068",
+          "published_at": "2026-12-23T00:00:00+09:00"
+        },
+        {
+          "title": "ドル/円年末大予想 クリスマス休暇の薄商いと介入警戒",
+          "url": "https://www.gaitame.com/media/entry/2026/12/24/093114",
+          "published_at": "2026-12-24T09:31:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "flows-btc-etf-202612",
+      "category": "flows",
+      "title": "米ビットコインETF、12/24に2.817億ドルの流入。週間は760万ドルの小幅流入、年間は約75億ドルの流出超過",
+      "impact": 15,
+      "confidence": 0.65,
+      "weight": 0.3,
+      "scope": [
+        "btcjpy"
+      ],
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "米ビットコインETFに456億円流入、年間では初の流出超過の可能性",
+          "url": "https://www.nadanews.com/398563/",
+          "published_at": "2026-12-28T08:30:00+09:00"
+        },
+        {
+          "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/",
+          "published_at": "2026-12-28T06:47:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "tech-btc-50k-202612",
+      "category": "technical",
+      "title": "BTCは7日で約6%反発も5万ドルを定着できず、12/5安値（終値43,025ドル）からの戻り局面",
+      "impact": 5,
+      "confidence": 0.55,
+      "weight": 0.3,
+      "scope": [
+        "btcjpy"
+      ],
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "ビットコイン4.9万ドル台、現物ETFへの流入拡大も5万ドル定着に課題",
+          "url": "https://www.nadanews.com/398559/",
+          "published_at": "2026-12-28T07:34:00+09:00"
+        },
+        {
+          "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/",
+          "published_at": "2026-12-28T06:47:00+09:00"
+        },
+        {
+          "title": "Bitcoin Price in December 2026",
+          "url": "https://bitcoinyears.com/prices/2026-12",
+          "published_at": "2026-12-27T00:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "onchain-btc-miner-stress-202612",
+      "category": "onchain",
+      "title": "採掘難易度が5.94%低下。12月のマイナー売却は推計17,021BTCで売り圧力",
+      "impact": -12,
+      "confidence": 0.55,
+      "weight": 0.15,
+      "scope": [
+        "btcjpy"
+      ],
+      "valid_until": "2026-12-31T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+          "published_at": "2026-12-28T06:20:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "sent-extreme-fear-202612",
+      "category": "sentiment",
+      "title": "恐怖強欲指数は13〜16の「極度の恐怖」が続く。資金調達率はほぼ中立で過熱感なし",
+      "impact": -5,
+      "confidence": 0.5,
+      "weight": 0.15,
+      "scope": [
+        "*"
+      ],
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "Bitcoin : le prix grimpe à 49 566 dollars malgré une peur extrême",
+          "url": "https://coinacademy.fr/actu/bitcoin/bitcoin-prix-quotidien-2026-12-27",
+          "published_at": "2026-12-27T17:00:00+09:00"
+        },
+        {
+          "title": "Crypto market today (28 Dec 2026)",
+          "url": "https://tradinggain.io/news/crypto-market-today-28-december-2026-5512/",
+          "published_at": "2026-12-28T03:30:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "exchange-coinbase-exploit-20261225",
+      "category": "exchange",
+      "title": "Coinbaseが不具合の悪用による自社資金の流出を公表、顧客資産への影響はないと説明",
+      "impact": -10,
+      "confidence": 0.6,
+      "weight": 0.12,
+      "scope": [
+        "*"
+      ],
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+          "published_at": "2026-12-26T00:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "exchange-bittrade-newyear-202612",
+      "category": "exchange",
+      "title": "BitTradeは年末年始も通常取引だが、スプレッドの大幅拡大に注意を喚起",
+      "impact": -8,
+      "confidence": 0.8,
+      "weight": 0.15,
+      "scope": [
+        "*"
+      ],
+      "valid_until": "2027-01-03T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "年末年始の営業について",
+          "url": "https://support.bittrade.co.jp/hc/ja/articles/64655471932185",
+          "published_at": "2026-12-18T00:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "flows-eth-etf-202612",
+      "category": "flows",
+      "title": "ETHのETFは12/24に約3,640万ドル流入、週間も小幅流入。ただし年間は流出超過",
+      "impact": 8,
+      "confidence": 0.5,
+      "weight": 0.25,
+      "scope": [
+        "ethjpy"
+      ],
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "米ビットコインETFに456億円流入、年間では初の流出超過の可能性",
+          "url": "https://www.nadanews.com/398563/",
+          "published_at": "2026-12-28T08:30:00+09:00"
+        },
+        {
+          "title": "Ethereum Is Down 41% and Its ETFs Keep Bleeding",
+          "url": "https://wp.optionbeast.com/2026/12/27/ethereum-is-down-41-and-its-etfs-keep-bleeding/",
+          "published_at": "2026-12-27T00:00:00+09:00"
+        },
+        {
+          "title": "Ethereum Price Tests $1,600: Can Bulls Defend This Key Support?",
+          "url": "https://coingape.com/markets/ethereum-price-tests-1600-can-bulls-defend-this-key-support",
+          "published_at": "2026-12-28T01:50:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "tech-eth-1600-202612",
+      "category": "technical",
+      "title": "ETHは1,600ドル付近で上値が重く、主要な移動平均を下回る",
+      "impact": -15,
+      "confidence": 0.5,
+      "weight": 0.25,
+      "scope": [
+        "ethjpy"
+      ],
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "Ethereum Price Tests $1,600: Can Bulls Defend This Key Support?",
+          "url": "https://coingape.com/markets/ethereum-price-tests-1600-can-bulls-defend-this-key-support",
+          "published_at": "2026-12-28T01:50:00+09:00"
+        },
+        {
+          "title": "Ethereum Is Down 41% and Its ETFs Keep Bleeding",
+          "url": "https://wp.optionbeast.com/2026/12/27/ethereum-is-down-41-and-its-etfs-keep-bleeding/",
+          "published_at": "2026-12-27T00:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "onchain-eth-eip8560-20270107",
+      "category": "onchain",
+      "title": "ETHは1/7にアテスター・スラッシング停止（EIP-8560）を実施予定、未対応ノードは更新が必要",
+      "impact": -8,
+      "confidence": 0.6,
+      "weight": 0.12,
+      "scope": [
+        "ethjpy"
+      ],
+      "valid_until": "2027-01-04T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "EIP-8560 / Temporarily disable attester slashings",
+          "url": "https://pq.ethereum.org/briefs/eip8560/",
+          "published_at": "2026-12-18T00:00:00+09:00"
+        },
+        {
+          "title": "Lighthouse v9.0.0 release",
+          "url": "https://github.com/sigp/lighthouse/releases/tag/v9.0.0",
+          "published_at": "2026-12-25T00:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "tech-xrp-below-1-202612",
+      "category": "technical",
+      "title": "XRPは0.8ドル前後で50日・200日移動平均を下回り、24時間でも主要銘柄より弱い",
+      "impact": -22,
+      "confidence": 0.55,
+      "weight": 0.35,
+      "scope": [
+        "xrpjpy"
+      ],
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "Ripple Became a Bank in 2026, but XRP Fell Below $1",
+          "url": "https://coinpaper.com/41419/ripple-became-a-bank-in-2026-but-xrp-fell-below-1-will-it-recover-in-2027",
+          "published_at": "2026-12-27T00:00:00+09:00"
+        },
+        {
+          "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/",
+          "published_at": "2026-12-28T06:47:00+09:00"
+        },
+        {
+          "title": "Crypto market today (28 Dec 2026)",
+          "url": "https://tradinggain.io/news/crypto-market-today-28-december-2026-5512/",
+          "published_at": "2026-12-28T03:30:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "tech-iost-downtrend-202612",
+      "category": "technical",
+      "title": "IOSTは12/25の0.000542ドルから0.000518ドルへ続落、30日で約17%安。出来高は約130万ドルと薄い",
+      "impact": -25,
+      "confidence": 0.55,
+      "weight": 0.4,
+      "scope": [
+        "iostjpy"
+      ],
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "IOST (IOST) Historical Prices",
+          "url": "https://www.coinlore.com/coin/iostoken/historical-data",
+          "published_at": "2026-12-27T00:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "other-iost-pq-plan-202612",
+      "category": "other",
+      "title": "IOSTが耐量子署名の導入計画を公表（実施日は未定）",
+      "impact": 4,
+      "confidence": 0.4,
+      "weight": 0.1,
+      "scope": [
+        "iostjpy"
+      ],
+      "valid_until": "2026-12-31T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "Latest IOST News",
+          "url": "https://coinmarketcap.com/cmc-ai/iostoken/latest-updates/",
+          "published_at": "2026-12-25T15:01:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "tech-jasmy-downtrend-202612",
+      "category": "technical",
+      "title": "JASMYは7日で約2%安、30日で約17%安。上昇継続を示す材料は見当たらない",
+      "impact": -20,
+      "confidence": 0.45,
+      "weight": 0.4,
+      "scope": [
+        "jasmyjpy"
+      ],
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "JasmyCoin Price",
+          "url": "https://metamask.com/price/jasmycoin",
+          "published_at": "2026-12-28T00:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "exchange-bittrade-jasmy-sales-20261209",
+      "category": "exchange",
+      "title": "BitTradeが販売所でのJASMY取扱いを12/9に終了。取引所での売買は継続",
+      "impact": -10,
+      "confidence": 0.8,
+      "weight": 0.2,
+      "scope": [
+        "jasmyjpy"
+      ],
+      "valid_until": "2027-01-04T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "【更新】【重要】取引所（BAT、ASTR、COT）・販売所（JASMY）取扱い廃止のお知らせ",
+          "url": "https://support.bittrade.co.jp/hc/ja/articles/63960436545689",
+          "published_at": "2026-12-09T15:20:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "exchange-bittrade-mexc-20270108",
+      "category": "exchange",
+      "title": "BitTradeが1/8からMEXCとの入出金を制限。DEPの出来高はMEXCに約8割集中し、流動性低下の懸念",
+      "impact": -20,
+      "confidence": 0.5,
+      "weight": 0.3,
+      "scope": [
+        "depjpy"
+      ],
+      "valid_until": "2027-01-04T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "【重要】MEXCおよびその関連会社との暗号資産の入出金制限に関するお知らせ",
+          "url": "https://support.bittrade.co.jp/hc/ja/articles/65710868893465",
+          "published_at": "2026-12-25T00:00:00+09:00"
+        },
+        {
+          "title": "DEAPCOIN 価格、チャート、DEP 仮想通貨",
+          "url": "https://www.coinlore.com/ja/coin/deapcoin",
+          "published_at": "2026-12-28T10:10:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "tech-dep-range-202612",
+      "category": "technical",
+      "title": "DEPは7日で約1.6%安、30日で約7%安。24時間の出来高は約8.4万ドルと極めて薄い",
+      "impact": -10,
+      "confidence": 0.5,
+      "weight": 0.3,
+      "scope": [
+        "depjpy"
+      ],
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "DEAPCOIN 価格、チャート、DEP 仮想通貨",
+          "url": "https://www.coinlore.com/ja/coin/deapcoin",
+          "published_at": "2026-12-28T10:10:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "exchange-bitpoint-delist-dep-jasmy-202610",
+      "category": "exchange",
+      "title": "ビットポイントが10/28にDEP・JASMYの取扱いを終了、国内の売買の受け皿が縮小",
+      "impact": -8,
+      "confidence": 0.7,
+      "weight": 0.12,
+      "scope": [
+        "depjpy",
+        "jasmyjpy"
+      ],
+      "valid_until": "2027-01-04T10:22:54+09:00",
+      "sources": [
+        {
+          "title": "取扱廃止銘柄のお知らせ（JVCEA）",
+          "url": "https://jvcea.or.jp/information/statistics-reports/20260904-001/",
+          "published_at": "2026-09-04T00:00:00+09:00"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "symbol": "btcjpy",
+      "score": -10,
+      "confidence": 0.5,
+      "horizon_hours": 24,
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "breakdown": [
+        {
+          "factor_id": "macro-fed-hike-bias-202612",
+          "contribution": -10
+        },
+        {
+          "factor_id": "geo-us-iran-hormuz-202612",
+          "contribution": -5
+        },
+        {
+          "factor_id": "flows-btc-etf-202612",
+          "contribution": 5
+        },
+        {
+          "factor_id": "tech-btc-50k-202612",
+          "contribution": 2
+        },
+        {
+          "factor_id": "onchain-btc-miner-stress-202612",
+          "contribution": -2
+        }
+      ],
+      "recommendation": {
+        "block_new_buy": false,
+        "block_new_sell": false,
+        "max_order_multiplier": 1.0
+      },
+      "reason": "4.9万ドル台まで週6%反発し、ETFも直近は流入。一方で5万ドルを定着できず、利上げ観測と中東情勢が重し。急落が濃厚とまでは言えず、買い停止は不要。年末の薄商いによる振れに注意。"
+    },
+    {
+      "symbol": "depjpy",
+      "score": -10,
+      "confidence": 0.4,
+      "horizon_hours": 24,
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "breakdown": [
+        {
+          "factor_id": "exchange-bittrade-mexc-20270108",
+          "contribution": -6
+        },
+        {
+          "factor_id": "tech-dep-range-202612",
+          "contribution": -3
+        },
+        {
+          "factor_id": "exchange-bittrade-newyear-202612",
+          "contribution": -1
+        }
+      ],
+      "recommendation": {
+        "block_new_buy": false,
+        "block_new_sell": false,
+        "max_order_multiplier": 0.8
+      },
+      "reason": "上昇が続いて買い戻せなくなる兆候は乏しく、売りの停止は不要。出来高が極めて薄く、1/8からのMEXCとの入出金制限で流動性がさらに落ちる恐れがあるため、注文量はやや抑える。"
+    },
+    {
+      "symbol": "ethjpy",
+      "score": -13,
+      "confidence": 0.5,
+      "horizon_hours": 24,
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "breakdown": [
+        {
+          "factor_id": "macro-fed-hike-bias-202612",
+          "contribution": -9
+        },
+        {
+          "factor_id": "geo-us-iran-hormuz-202612",
+          "contribution": -4
+        },
+        {
+          "factor_id": "tech-eth-1600-202612",
+          "contribution": -4
+        },
+        {
+          "factor_id": "flows-eth-etf-202612",
+          "contribution": 5
+        },
+        {
+          "factor_id": "onchain-eth-eip8560-20270107",
+          "contribution": -1
+        }
+      ],
+      "recommendation": {
+        "block_new_buy": false,
+        "block_new_sell": false,
+        "max_order_multiplier": 1.0
+      },
+      "reason": "1,600ドル付近で上値が重く、移動平均の下で推移。ETFは小幅流入に転じ、下げは一服。利上げ観測が重しだが、急落を示す決定的な材料はなく、買い停止は不要。"
+    },
+    {
+      "symbol": "iostjpy",
+      "score": -20,
+      "confidence": 0.45,
+      "horizon_hours": 24,
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "breakdown": [
+        {
+          "factor_id": "tech-iost-downtrend-202612",
+          "contribution": -11
+        },
+        {
+          "factor_id": "macro-fed-hike-bias-202612",
+          "contribution": -6
+        },
+        {
+          "factor_id": "geo-us-iran-hormuz-202612",
+          "contribution": -2
+        },
+        {
+          "factor_id": "exchange-bittrade-newyear-202612",
+          "contribution": -1
+        }
+      ],
+      "recommendation": {
+        "block_new_buy": false,
+        "block_new_sell": false,
+        "max_order_multiplier": 0.8
+      },
+      "reason": "12/25以降じり安で、30日では約17%安。独自の買い材料は乏しく、出来高も薄いため地合い悪化時に下げやすい。買いは止めないが、注文量はやや抑える。"
+    },
+    {
+      "symbol": "jasmyjpy",
+      "score": -14,
+      "confidence": 0.4,
+      "horizon_hours": 24,
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "breakdown": [
+        {
+          "factor_id": "tech-jasmy-downtrend-202612",
+          "contribution": -8
+        },
+        {
+          "factor_id": "macro-fed-hike-bias-202612",
+          "contribution": -4
+        },
+        {
+          "factor_id": "exchange-bittrade-jasmy-sales-20261209",
+          "contribution": -2
+        }
+      ],
+      "recommendation": {
+        "block_new_buy": false,
+        "block_new_sell": false,
+        "max_order_multiplier": 0.8
+      },
+      "reason": "30日で約17%安と弱く、上昇が続いて買い戻せなくなる兆候は乏しいため、売りの停止は不要。BitTradeの販売所では終了したが取引所の売買は継続。年末の薄商いを踏まえ注文量はやや抑える。"
+    },
+    {
+      "symbol": "xrpjpy",
+      "score": -18,
+      "confidence": 0.5,
+      "horizon_hours": 24,
+      "valid_until": "2026-12-29T10:22:54+09:00",
+      "breakdown": [
+        {
+          "factor_id": "tech-xrp-below-1-202612",
+          "contribution": -9
+        },
+        {
+          "factor_id": "macro-fed-hike-bias-202612",
+          "contribution": -7
+        },
+        {
+          "factor_id": "geo-us-iran-hormuz-202612",
+          "contribution": -2
+        }
+      ],
+      "recommendation": {
+        "block_new_buy": false,
+        "block_new_sell": false,
+        "max_order_multiplier": 1.0
+      },
+      "reason": "0.8ドル前後で移動平均の下にあり、24時間でもBTC・ETHより弱い。新たな買い材料は確認できず下向き寄りだが、急落を示す材料もないため、買い停止は不要。"
+    }
+  ],
+  "events": [
+    {
+      "id": "us-fomc-minutes-20261230",
+      "name": "FOMC議事要旨公表（12/8〜9会合分）",
+      "at": "2026-12-31T04:00:00+09:00",
+      "severity": "medium",
+      "scope": [
+        "*"
+      ]
+    },
+    {
+      "id": "us-jolts-20270105",
+      "name": "米JOLTS求人件数（11月分）",
+      "at": "2027-01-06T00:00:00+09:00",
+      "severity": "medium",
+      "scope": [
+        "*"
+      ]
+    },
+    {
+      "id": "eth-eip8560-20270107",
+      "name": "Ethereum EIP-8560適用（アテスター・スラッシングの一時停止）",
+      "at": "2027-01-07T15:27:35+09:00",
+      "severity": "medium",
+      "scope": [
+        "ethjpy"
+      ]
+    },
+    {
+      "id": "bittrade-mexc-restriction-20270108",
+      "name": "BitTrade、MEXCとの暗号資産入出金を制限開始（時刻は未公表）",
+      "at": "2027-01-08T00:00:00+09:00",
+      "severity": "low",
+      "scope": [
+        "depjpy"
+      ]
+    },
+    {
+      "id": "us-nfp-20270108",
+      "name": "米雇用統計（12月分）",
+      "at": "2027-01-08T22:30:00+09:00",
+      "severity": "high",
+      "pause_before_min": 30,
+      "pause_after_min": 60,
+      "scope": [
+        "*"
+      ]
+    }
+  ]
+}
