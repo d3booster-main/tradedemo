@@ -1,473 +1,556 @@
 {
   "schema_version": "1.0",
-  "feed_id": "daily-intel-20261229-0708",
-  "generated_at": "2026-12-29T07:08:39+09:00",
-  "valid_until": "2026-12-30T07:08:39+09:00",
+  "feed_id": "daily-intel-20261230-0712",
+  "generated_at": "2026-12-30T07:12:45+09:00",
+  "valid_until": "2026-12-31T07:12:45+09:00",
   "source": {
     "name": "daily-intel",
     "model": "claude-opus-5-6",
-    "run_id": "session_01UJrYBiJWonAhvXqopUy53J",
+    "run_id": "session_01UJrYBmoYPgjVfj4S6uHKqE",
     "expected_interval_hours": 24
   },
   "market": {
     "regime": "risk_off",
-    "score": -28,
+    "score": -27,
     "confidence": 0.55,
-    "summary": "米軍のキューバ攻撃を受けてBTCは5万ドル手前から一時47,644ドルまで急落し、その後48,600ドル台へ戻した。米当局は追加攻撃の予定はないとする一方、トランプ氏は続行を示唆。Mt.Gox関連の約34,358BTCの移動、1月の追加利上げ観測（約85%）、米10年債の5%台も重しで、恐怖強欲指数は12。地合いは下向きだが、下げは一服しており全面的な買い停止には至らない。ドル円は163円目前で介入にも警戒。12/31午前4時にFOMC議事要旨。"
+    "summary": "BTCは一時49,000ドル台へ戻したが、5万ドルを回復できず47,900ドル前後へ反落。米10年債が5.07%へ上昇し、1月の追加利上げ観測（82〜85%）とハイテク株安が重し。キューバ攻撃への市場の反応は限定的だが、追加攻撃の示唆とホルムズ海峡の混乱は続く。一方、米ビットコインETFは3営業日連続の純流入。恐怖強欲指数は12。下向きだが急落の様相ではなく、買いは止めず注文量を抑える。ドル円は162円台後半で介入に警戒。12/31午前4時にFOMC議事要旨。"
   },
   "factors": [
     {
-      "id": "geo-us-cuba-strike-20261228",
-      "category": "geopolitics",
-      "title": "米軍が12/28にハバナの軍事施設を空爆、キューバは断交。米当局は追加攻撃の予定なしとする一方、トランプ氏は続行を示唆",
-      "impact": -40,
-      "confidence": 0.65,
+      "id": "macro-fed-hike-bias-202612",
+      "category": "macro",
+      "title": "米10年債利回りが5.07%へ上昇し、7年債入札も不調。1月の追加利上げ織り込みは82〜85%。12/31午前4時のFOMC議事要旨に警戒",
+      "impact": -32,
+      "confidence": 0.7,
       "weight": 0.35,
       "scope": [
         "*"
       ],
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2027-01-01T07:12:45+09:00",
       "sources": [
         {
-          "title": "Oil prices settle lower, shaking off US strike on Cuba (Reuters)",
-          "url": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234",
-          "published_at": "2026-12-28T00:00:00+09:00"
+          "title": "investingLive Americas FX news wrap 29 Dec",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+          "published_at": "2026-12-30T06:11:06+09:00"
         },
         {
-          "title": "Tech stocks join BTC and gold in the red after US strikes Cuba",
-          "url": "https://www.cryptopolitan.com/tech-stocks-btc-gold-red-us-strikes-cuba/",
-          "published_at": "2026-12-29T06:10:00+09:00"
+          "title": "Stock market today: Dow, S&P 500, Nasdaq decline",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+          "published_at": "2026-12-30T03:12:00+09:00"
         },
         {
-          "title": "戦争が始まるとビットコインはなぜ売られるのか",
-          "url": "https://www.nadanews.com/398694/",
-          "published_at": "2026-12-29T06:00:00+09:00"
+          "title": "【今日のドル円】大納会の薄商いに要注意！深夜FOMC議事要旨と163円の介入警戒ラインが焦点",
+          "url": "https://www.gaitame.com/media/entry/2026/12/30/062053",
+          "published_at": "2026-12-30T06:20:53+09:00"
         }
       ]
     },
     {
-      "id": "macro-fed-hike-bias-202612",
-      "category": "macro",
-      "title": "FRBは12/9に4.00〜4.25%へ利上げ。市場は1月の追加利上げを約85%織り込み、米10年債は5%台、ドル指数は高水準",
-      "impact": -30,
-      "confidence": 0.65,
-      "weight": 0.3,
+      "id": "geo-us-cuba-strike-20261228",
+      "category": "geopolitics",
+      "title": "米国のキューバ攻撃後、市場の反応は限定的で報復も未確認。ただしトランプ氏は「第一段階」とし追加攻撃の可能性を示唆",
+      "impact": -25,
+      "confidence": 0.6,
+      "weight": 0.25,
       "scope": [
         "*"
       ],
-      "valid_until": "2026-12-31T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "sources": [
         {
-          "title": "US Strike on Cuba Clouds Bitcoin's $50K Outlook",
-          "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
-          "published_at": "2026-12-28T19:36:35+09:00"
+          "title": "ドル円、介入警戒感の中で上値に慎重 米のキューバ攻撃は冷静な受け止め",
+          "url": "https://fx.minkabu.jp/news/388363",
+          "published_at": "2026-12-30T06:45:00+09:00"
         },
         {
-          "title": "Tech stocks join BTC and gold in the red after US strikes Cuba",
-          "url": "https://www.cryptopolitan.com/tech-stocks-btc-gold-red-us-strikes-cuba/",
-          "published_at": "2026-12-29T06:10:00+09:00"
+          "title": "Stock market today: Dow, S&P 500, Nasdaq decline",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+          "published_at": "2026-12-30T03:12:00+09:00"
         },
         {
-          "title": "【今日のドル円】163円目前！介入警戒感 vs 有事のドル買い",
-          "url": "https://www.gaitame.com/media/entry/2026/12/29/061821",
-          "published_at": "2026-12-29T06:18:00+09:00"
+          "title": "investingLive Americas FX news wrap 29 Dec",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+          "published_at": "2026-12-30T06:11:06+09:00"
         }
       ]
     },
     {
       "id": "geo-us-iran-hormuz-202612",
       "category": "geopolitics",
-      "title": "イランが制裁解除なしの対米交渉を拒否、ホルムズ海峡周辺でタンカー被害が継続。ただし原油は反落（ブレント90.15ドル）",
+      "title": "ホルムズ海峡周辺の海運障害が続き、米国の対イラン大規模戦闘再開も検討中との報道。原油は4日続落（WTI 78ドル台）",
       "impact": -18,
+      "confidence": 0.5,
+      "weight": 0.2,
+      "scope": [
+        "*"
+      ],
+      "valid_until": "2026-12-31T07:12:45+09:00",
+      "sources": [
+        {
+          "title": "investingLive Americas FX news wrap 29 Dec",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+          "published_at": "2026-12-30T06:11:06+09:00"
+        },
+        {
+          "title": "Oil prices edge lower (Reuters)",
+          "url": "https://www.brecorder.com/news/40455766/oil-prices-edge-lower",
+          "published_at": "2026-12-29T09:12:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "macro-us-stocks-tech-20261229",
+      "category": "macro",
+      "title": "米株は小幅安（ナスダック約0.6%安）。ハイテク株の軟調とドル高でリスク選好が後退",
+      "impact": -15,
       "confidence": 0.6,
       "weight": 0.2,
       "scope": [
         "*"
       ],
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-30T19:12:45+09:00",
       "sources": [
         {
-          "title": "Oil prices settle lower, shaking off US strike on Cuba (Reuters)",
-          "url": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234",
-          "published_at": "2026-12-28T00:00:00+09:00"
+          "title": "investingLive Americas FX news wrap 29 Dec",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+          "published_at": "2026-12-30T06:11:06+09:00"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq decline",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+          "published_at": "2026-12-30T03:12:00+09:00"
         }
       ]
     },
     {
       "id": "macro-boj-hike-yen-202612",
       "category": "macro",
-      "title": "ドル円が162.91円まで上昇し163円目前。円安は円建て価格を支えるが、介入による急な円高は下押しの恐れ",
-      "impact": -10,
+      "title": "ドル円は162円台後半で高止まり。円安は円建て価格を支えるが、163円超では介入による急な円高に警戒",
+      "impact": -8,
       "confidence": 0.5,
       "weight": 0.15,
       "scope": [
         "*"
       ],
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "sources": [
         {
-          "title": "【今日のドル円】163円目前！介入警戒感 vs 有事のドル買い",
-          "url": "https://www.gaitame.com/media/entry/2026/12/29/061821",
-          "published_at": "2026-12-29T06:18:00+09:00"
+          "title": "【今日のドル円】大納会の薄商いに要注意！深夜FOMC議事要旨と163円の介入警戒ラインが焦点",
+          "url": "https://www.gaitame.com/media/entry/2026/12/30/062053",
+          "published_at": "2026-12-30T06:20:53+09:00"
+        },
+        {
+          "title": "ドル円、介入警戒感の中で上値に慎重 米のキューバ攻撃は冷静な受け止め",
+          "url": "https://fx.minkabu.jp/news/388363",
+          "published_at": "2026-12-30T06:45:00+09:00"
         }
       ]
     },
     {
       "id": "sent-extreme-fear-202612",
       "category": "sentiment",
-      "title": "恐怖強欲指数は12の「極度の恐怖」。暗号資産の清算は約3.2億ドルで、直近の時間帯は買い持ちの清算が大半",
-      "impact": -15,
+      "title": "恐怖強欲指数は12の「極度の恐怖」。主要3取引所の24時間清算は約1.74億ドルで、投げ売りの規模は限定的",
+      "impact": -10,
       "confidence": 0.5,
-      "weight": 0.15,
+      "weight": 0.12,
       "scope": [
         "*"
       ],
-      "valid_until": "2026-12-29T19:08:39+09:00",
+      "valid_until": "2026-12-30T19:12:45+09:00",
       "sources": [
         {
-          "title": "Mt. Gox Moves $1.66 Billion in Bitcoin as Cuba Strike and Liquidations Drag Crypto Below $48,000",
-          "url": "https://que.com/mt-gox-moves-1-66-billion-in-bitcoin-as-cuba-strike-and-liquidations-drag-crypto-below-48000/",
-          "published_at": "2026-12-29T02:06:15+09:00"
+          "title": "Crypto market December 29: Cuba shock absorbed, EU ban",
+          "url": "https://cryptoticker.io/en/crypto-market-december-29-2026/",
+          "published_at": "2026-12-29T16:15:41+09:00"
         },
         {
-          "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-          "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-          "published_at": "2026-12-29T02:50:47+09:00"
+          "title": "Crypto Market Value Falls 3.86% to $1.78 Trillion as Bitcoin Slips",
+          "url": "https://www.tokenpost.com/news/investing/83762",
+          "published_at": "2026-12-30T06:07:16+09:00"
         }
       ]
     },
     {
       "id": "exchange-bittrade-newyear-202612",
       "category": "exchange",
-      "title": "BitTradeは年末年始も通常取引だが、流動性低下によるスプレッド拡大に注意を喚起",
+      "title": "年末年始で市場の流動性が低下。BitTradeも年末年始の営業について告知しており、スプレッド拡大に注意",
       "impact": -8,
-      "confidence": 0.8,
+      "confidence": 0.65,
       "weight": 0.12,
       "scope": [
         "*"
       ],
-      "valid_until": "2027-01-03T07:08:39+09:00",
+      "valid_until": "2027-01-03T07:12:45+09:00",
       "sources": [
         {
-          "title": "年末年始の営業について",
-          "url": "https://support.bittrade.co.jp/hc/ja/articles/64655471932185",
-          "published_at": "2026-12-18T00:00:00+09:00"
-        }
-      ]
-    },
-    {
-      "id": "onchain-mtgox-transfer-20261228",
-      "category": "onchain",
-      "title": "Mt.Gox関連ウォレットが約34,358BTC（約16.6億ドル）を約7カ月ぶりに移動。取引所への送金は確認されず、目的は不明",
-      "impact": -25,
-      "confidence": 0.5,
-      "weight": 0.25,
-      "scope": [
-        "btcjpy"
-      ],
-      "valid_until": "2026-12-31T07:08:39+09:00",
-      "sources": [
-        {
-          "title": "Mt. Gox transfer moves $1.66B; repayments unconfirmed",
-          "url": "https://en.cryptonomist.ch/2026/12/28/mt-gox-transfer/",
-          "published_at": "2026-12-28T19:14:24+09:00"
+          "title": "BitTrade お知らせ一覧",
+          "url": "https://support.bittrade.co.jp/hc/ja/categories/360002149873-%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+          "published_at": "2026-12-29T00:00:00+09:00"
         },
         {
-          "title": "Mt. Gox-linked wallets move 34,358 bitcoin to two unlabeled addresses",
-          "url": "https://coinpaprika.com/news/mt-gox-wallets-move-34358-bitcoin",
-          "published_at": "2026-12-28T19:02:00+09:00"
-        },
-        {
-          "title": "Mt. Gox Moves $1.66B in BTC After Pause, Whale Rotates ETH",
-          "url": "https://dailycoin.com/mt-gox-bitcoin-transfer-whale-eth-rotation",
-          "published_at": "2026-12-29T01:30:00+09:00"
+          "title": "【今日のドル円】大納会の薄商いに要注意！深夜FOMC議事要旨と163円の介入警戒ラインが焦点",
+          "url": "https://www.gaitame.com/media/entry/2026/12/30/062053",
+          "published_at": "2026-12-30T06:20:53+09:00"
         }
       ]
     },
     {
       "id": "tech-btc-50k-202612",
       "category": "technical",
-      "title": "BTCは5万ドル手前から一時47,644ドルへ急落後、48,600ドル台へ戻す。次の支持は46,000ドル付近、上値は50,600ドル",
-      "impact": -15,
-      "confidence": 0.55,
+      "title": "BTCは5万ドルを維持できず47,900ドル前後へ約1〜2%安。支持は47,000ドル付近と46,096ドル、上値は50,000〜50,900ドル",
+      "impact": -22,
+      "confidence": 0.6,
       "weight": 0.3,
       "scope": [
         "btcjpy"
       ],
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "sources": [
         {
-          "title": "US Strike on Cuba Clouds Bitcoin's $50K Outlook",
-          "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
-          "published_at": "2026-12-28T19:36:35+09:00"
+          "title": "Bitcoin price risks losing $47K after Christmas rally fades",
+          "url": "https://crypto.news/bitcoin-price-47k-support-christmas-rally/",
+          "published_at": "2026-12-30T03:08:46+09:00"
         },
         {
-          "title": "戦争が始まるとビットコインはなぜ売られるのか",
-          "url": "https://www.nadanews.com/398694/",
-          "published_at": "2026-12-29T06:00:00+09:00"
+          "title": "investingLive Americas FX news wrap 29 Dec",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+          "published_at": "2026-12-30T06:11:06+09:00"
         },
         {
-          "title": "Bitcoin outlook after US strikes on Cuba: $40K next?",
-          "url": "https://crypto.news/bitcoin-outlook-us-strikes-cuba-40000/",
-          "published_at": "2026-12-29T00:17:46+09:00"
+          "title": "Crypto Market Value Falls 3.86% to $1.78 Trillion as Bitcoin Slips",
+          "url": "https://www.tokenpost.com/news/investing/83762",
+          "published_at": "2026-12-30T06:07:16+09:00"
+        }
+      ]
+    },
+    {
+      "id": "onchain-mtgox-transfer-20261228",
+      "category": "onchain",
+      "title": "Mt.Gox関連の約34,358BTCの移動は目的不明のまま。取引所への入金や売却の兆候は報じられていない",
+      "impact": -18,
+      "confidence": 0.5,
+      "weight": 0.2,
+      "scope": [
+        "btcjpy"
+      ],
+      "valid_until": "2026-12-31T07:12:45+09:00",
+      "sources": [
+        {
+          "title": "Bitcoin price risks losing $47K after Christmas rally fades",
+          "url": "https://crypto.news/bitcoin-price-47k-support-christmas-rally/",
+          "published_at": "2026-12-30T03:08:46+09:00"
+        },
+        {
+          "title": "$1.66 Billion Bitcoin Transfer Tied to Mt. Gox Shows No Sign of a Sale So Far",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/1-66-billion-bitcoin-transfer-115039878.html",
+          "published_at": "2026-12-28T20:50:00+09:00"
         }
       ]
     },
     {
       "id": "flows-btc-etf-202612",
       "category": "flows",
-      "title": "米ビットコインETFは12/24に2.817億ドル流入したが、12月累計は約17億ドルの流出超過。12/28分は未確認",
-      "impact": 3,
-      "confidence": 0.55,
+      "title": "米ビットコインETFは12/28に1.478億ドルの純流入で3営業日連続プラス。ただし12月累計は約17億ドルの流出超過",
+      "impact": 15,
+      "confidence": 0.65,
       "weight": 0.25,
       "scope": [
         "btcjpy"
       ],
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "sources": [
         {
-          "title": "Bitcoin ETF Flows December 2026",
-          "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026",
-          "published_at": "2026-12-27T19:00:00+09:00"
+          "title": "Bitcoin falls below $48,000 amid rising Treasury yields and declining risk appetite",
+          "url": "https://www.economies.com/crypto/news/bitcoin-falls-below-48-000-amid-rising-treasury-yields-and-declining-risk-appetite-51405",
+          "published_at": "2026-12-30T03:32:00+09:00"
         },
         {
-          "title": "Bitcoin outlook after US strikes on Cuba: $40K next?",
-          "url": "https://crypto.news/bitcoin-outlook-us-strikes-cuba-40000/",
-          "published_at": "2026-12-29T00:17:46+09:00"
+          "title": "Crypto Market Today: BTC Reclaims $49K, ETF Inflows Return",
+          "url": "https://cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains",
+          "published_at": "2026-12-29T16:55:35+09:00"
+        },
+        {
+          "title": "Bitcoin's $50,000 comeback falters as three major risks emerge",
+          "url": "https://invezz.com/news/2026/12/29/bitcoins-50000-comeback-falters-as-three-major-risks-emerge/",
+          "published_at": "2026-12-29T10:57:00+09:00"
         }
       ]
     },
     {
       "id": "tech-eth-1600-202612",
       "category": "technical",
-      "title": "ETHは1,600ドルで跳ね返され1,550ドル（24時間で約3%安）。20日線の1,536ドルと1,500ドルが支持",
+      "title": "ETHは1,585ドルから1,532〜1,537ドルへ反落。二度守った1,521ドル付近が支持で、割れると1,483ドルが視野",
       "impact": -18,
       "confidence": 0.55,
       "weight": 0.3,
       "scope": [
         "ethjpy"
       ],
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "sources": [
         {
-          "title": "Ethereum Price Forecast: BitMine pauses ETH buying after reaching 5% target",
-          "url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-bitmine-pauses-eth-buying-after-reaching-5-target-202612282007",
-          "published_at": "2026-12-29T05:07:21+09:00"
+          "title": "Ethereum Price Forecast: ETH-USD ($1,547)",
+          "url": "https://www.tradingnews.com/news/ethereum-price-forecast-eth-usd-holds-1521-floor-1624-break-glamsterdam-1750-usd-target",
+          "published_at": "2026-12-30T02:15:00+09:00"
         },
         {
-          "title": "Ethereum Price Prediction: Will ETH Clear $1,600 After Monday's Dip?",
-          "url": "https://coinedition.com/ethereum-price-prediction-will-eth-clear-1600-after-mondays-dip/",
-          "published_at": "2026-12-28T19:30:00+09:00"
+          "title": "Bitcoin falls below $48,000 amid rising Treasury yields and declining risk appetite",
+          "url": "https://www.economies.com/crypto/news/bitcoin-falls-below-48-000-amid-rising-treasury-yields-and-declining-risk-appetite-51405",
+          "published_at": "2026-12-30T03:32:00+09:00"
+        },
+        {
+          "title": "Crypto Market Value Falls 3.86% to $1.78 Trillion as Bitcoin Slips",
+          "url": "https://www.tokenpost.com/news/investing/83762",
+          "published_at": "2026-12-30T06:07:16+09:00"
         }
       ]
     },
     {
       "id": "flows-eth-etf-202612",
       "category": "flows",
-      "title": "ETHのETFは先週1,680万ドルの純流入で2週連続のプラス",
-      "impact": 8,
+      "title": "ETHのETFは12/28に970万ドルの純流出へ転じ、12月累計も約2億ドルの流出超過",
+      "impact": -12,
       "confidence": 0.6,
       "weight": 0.2,
       "scope": [
         "ethjpy"
       ],
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "sources": [
         {
-          "title": "Ethereum Price Forecast: BitMine pauses ETH buying after reaching 5% target",
-          "url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-bitmine-pauses-eth-buying-after-reaching-5-target-202612282007",
-          "published_at": "2026-12-29T05:07:21+09:00"
+          "title": "Bitcoin falls below $48,000 amid rising Treasury yields and declining risk appetite",
+          "url": "https://www.economies.com/crypto/news/bitcoin-falls-below-48-000-amid-rising-treasury-yields-and-declining-risk-appetite-51405",
+          "published_at": "2026-12-30T03:32:00+09:00"
         },
         {
-          "title": "Ethereum Price Prediction: Will ETH Clear $1,600 After Monday's Dip?",
-          "url": "https://coinedition.com/ethereum-price-prediction-will-eth-clear-1600-after-mondays-dip/",
-          "published_at": "2026-12-28T19:30:00+09:00"
+          "title": "Crypto Market Today: BTC Reclaims $49K, ETF Inflows Return",
+          "url": "https://cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains",
+          "published_at": "2026-12-29T16:55:35+09:00"
+        },
+        {
+          "title": "Ethereum Price Forecast: ETH-USD ($1,547)",
+          "url": "https://www.tradingnews.com/news/ethereum-price-forecast-eth-usd-holds-1521-floor-1624-break-glamsterdam-1750-usd-target",
+          "published_at": "2026-12-30T02:15:00+09:00"
         }
       ]
     },
     {
       "id": "flows-eth-bitmine-pause-202612",
       "category": "flows",
-      "title": "BitMineが供給量の5%の保有目標に達しETHの購入を停止。大口の継続的な買い手が後退",
-      "impact": -18,
-      "confidence": 0.6,
-      "weight": 0.2,
+      "title": "BitMineが供給量の約5%の保有に達しETHの購入を停止。大口の継続的な買い手が後退",
+      "impact": -15,
+      "confidence": 0.55,
+      "weight": 0.15,
       "scope": [
         "ethjpy"
       ],
-      "valid_until": "2027-01-01T07:08:39+09:00",
+      "valid_until": "2027-01-01T07:12:45+09:00",
       "sources": [
         {
-          "title": "Ethereum Price Forecast: BitMine pauses ETH buying after reaching 5% target",
-          "url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-bitmine-pauses-eth-buying-after-reaching-5-target-202612282007",
-          "published_at": "2026-12-29T05:07:21+09:00"
+          "title": "Ethereum Price Forecast: ETH-USD ($1,547)",
+          "url": "https://www.tradingnews.com/news/ethereum-price-forecast-eth-usd-holds-1521-floor-1624-break-glamsterdam-1750-usd-target",
+          "published_at": "2026-12-30T02:15:00+09:00"
         }
       ]
     },
     {
-      "id": "onchain-eth-eip8560-20270107",
+      "id": "onchain-eth-exit-queue-202612",
       "category": "onchain",
-      "title": "ETHは1/7にアテスター・スラッシング停止（EIP-8560）を実施予定、ノードの更新が必要",
-      "impact": -6,
-      "confidence": 0.6,
-      "weight": 0.1,
+      "title": "ETHの引き出し待ちが約115万ETH（約21日分）に対し、預け入れ待ちは約9.8万ETH。潜在的な売り圧力",
+      "impact": -12,
+      "confidence": 0.4,
+      "weight": 0.15,
       "scope": [
         "ethjpy"
       ],
-      "valid_until": "2027-01-04T07:08:39+09:00",
+      "valid_until": "2027-01-01T07:12:45+09:00",
       "sources": [
         {
-          "title": "EIP-8560 / Temporarily disable attester slashings",
-          "url": "https://pq.ethereum.org/briefs/eip8560/",
-          "published_at": "2026-12-18T00:00:00+09:00"
+          "title": "Ethereum Price Forecast: ETH-USD ($1,547)",
+          "url": "https://www.tradingnews.com/news/ethereum-price-forecast-eth-usd-holds-1521-floor-1624-break-glamsterdam-1750-usd-target",
+          "published_at": "2026-12-30T02:15:00+09:00"
         }
       ]
     },
     {
       "id": "tech-xrp-below-1-202612",
       "category": "technical",
-      "title": "XRPは0.76ドル台へ24時間で約5%安とBTCより弱い。0.745〜0.755ドルを割ると0.64ドルが視野",
+      "title": "XRPは0.745〜0.749ドルへ約2%安と主要銘柄で弱い。0.744〜0.750ドルの支持帯におり、0.7355ドル割れで0.7152ドルが視野",
       "impact": -32,
       "confidence": 0.6,
       "weight": 0.35,
       "scope": [
         "xrpjpy"
       ],
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "sources": [
         {
-          "title": "XRP Price Falls Below $0.77, Worse Than Bitcoin. Record ETF Exits Explain Why",
-          "url": "https://www.cryptotimes.io/2026/12/28/xrp-price-falls-below-0-77-amid-record-etf-outflows-bitcoin-slide/",
-          "published_at": "2026-12-28T20:32:42+09:00"
+          "title": "XRP Price Forecast: XRP-USD ($0.7526)",
+          "url": "https://www.tradingnews.com/news/xrp-price-forecast-xrp-usd-slides-to-0-7526-close-over-0-7934-opens-0-83-usd-target-before-escrow-unlock",
+          "published_at": "2026-12-30T02:27:00+09:00"
         },
         {
-          "title": "Why XRP Is Falling Today",
-          "url": "https://www.fool.com/investing/2026/12/28/why-xrp-is-falling-today/",
-          "published_at": "2026-12-29T01:23:00+09:00"
+          "title": "Bitcoin falls below $48,000 amid rising Treasury yields and declining risk appetite",
+          "url": "https://www.economies.com/crypto/news/bitcoin-falls-below-48-000-amid-rising-treasury-yields-and-declining-risk-appetite-51405",
+          "published_at": "2026-12-30T03:32:00+09:00"
+        },
+        {
+          "title": "Crypto Market Value Falls 3.86% to $1.78 Trillion as Bitcoin Slips",
+          "url": "https://www.tokenpost.com/news/investing/83762",
+          "published_at": "2026-12-30T06:07:16+09:00"
         }
       ]
     },
     {
       "id": "flows-xrp-etf-202612",
       "category": "flows",
-      "title": "XRPのETFは12月に3,612万ドルの純流出（12/24時点）で、上場以来最大の月間流出",
-      "impact": -22,
+      "title": "XRPのETFは12月に3,000万ドル超の純流出で、月間として過去最大の規模",
+      "impact": -20,
       "confidence": 0.55,
-      "weight": 0.25,
+      "weight": 0.2,
       "scope": [
         "xrpjpy"
       ],
-      "valid_until": "2026-12-31T07:08:39+09:00",
+      "valid_until": "2027-01-01T07:12:45+09:00",
       "sources": [
         {
-          "title": "XRP Price Falls Below $0.77, Worse Than Bitcoin. Record ETF Exits Explain Why",
-          "url": "https://www.cryptotimes.io/2026/12/28/xrp-price-falls-below-0-77-amid-record-etf-outflows-bitcoin-slide/",
-          "published_at": "2026-12-28T20:32:42+09:00"
+          "title": "XRP Price Forecast: XRP-USD ($0.7526)",
+          "url": "https://www.tradingnews.com/news/xrp-price-forecast-xrp-usd-slides-to-0-7526-close-over-0-7934-opens-0-83-usd-target-before-escrow-unlock",
+          "published_at": "2026-12-30T02:27:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "onchain-xrp-escrow-20270101",
+      "category": "onchain",
+      "title": "1/1にリップル社の10億XRPのエスクロー解除を予定。例月は約7億XRPが再ロックされるため実質的な影響は限定的",
+      "impact": -8,
+      "confidence": 0.55,
+      "weight": 0.12,
+      "scope": [
+        "xrpjpy"
+      ],
+      "valid_until": "2027-01-01T19:12:45+09:00",
+      "sources": [
+        {
+          "title": "XRP Price Forecast: XRP-USD ($0.7526)",
+          "url": "https://www.tradingnews.com/news/xrp-price-forecast-xrp-usd-slides-to-0-7526-close-over-0-7934-opens-0-83-usd-target-before-escrow-unlock",
+          "published_at": "2026-12-30T02:27:00+09:00"
+        },
+        {
+          "title": "Crypto market December 29: Cuba shock absorbed, EU ban",
+          "url": "https://cryptoticker.io/en/crypto-market-december-29-2026/",
+          "published_at": "2026-12-29T16:15:41+09:00"
         }
       ]
     },
     {
       "id": "tech-iost-downtrend-202612",
       "category": "technical",
-      "title": "IOSTは0.000504ドルへ約3%安、12/25の0.000542ドルから続落。出来高は約130万ドルと薄い",
-      "impact": -30,
-      "confidence": 0.55,
+      "title": "IOSTは0.000507ドルで24時間では約0.6%高と下げ止まり。7日で約3.9%安、30日で約9.5%安と基調は弱く、出来高も薄い",
+      "impact": -18,
+      "confidence": 0.5,
       "weight": 0.4,
       "scope": [
         "iostjpy"
       ],
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "sources": [
         {
-          "title": "IOST (IOST) Historical Prices",
-          "url": "https://www.coinlore.com/coin/iostoken/historical-data",
-          "published_at": "2026-12-28T00:00:00+09:00"
+          "title": "IOST Price, Chart, Market Cap",
+          "url": "https://www.coinlore.com/coin/iostoken",
+          "published_at": "2026-12-30T07:08:00+09:00"
         }
       ]
     },
     {
       "id": "tech-jasmy-downtrend-202612",
       "category": "technical",
-      "title": "JASMYは0.00256ドル、7日で約3.7%安、30日で約18.5%安。上昇継続を示す材料は見当たらない",
-      "impact": -22,
+      "title": "JASMYは0.00256ドルで24時間はほぼ横ばい、30日で約16%安。上昇継続を示す材料は見当たらない",
+      "impact": -18,
       "confidence": 0.5,
       "weight": 0.4,
       "scope": [
         "jasmyjpy"
       ],
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "sources": [
         {
           "title": "JasmyCoin Price",
           "url": "https://metamask.com/price/jasmycoin",
-          "published_at": "2026-12-28T00:00:00+09:00"
+          "published_at": "2026-12-29T00:00:00+09:00"
         },
         {
-          "title": "Latest JasmyCoin (JASMY) Price Analysis",
-          "url": "https://coinmarketcap.com/cmc-ai/jasmy/price-analysis/",
-          "published_at": "2026-12-28T23:22:00+09:00"
+          "title": "JasmyCoin (JASMY) Historical Prices",
+          "url": "https://www.coinlore.com/coin/jasmycoin/historical-data",
+          "published_at": "2026-12-29T00:00:00+09:00"
         }
       ]
     },
     {
       "id": "exchange-bittrade-jasmy-sales-20261209",
       "category": "exchange",
-      "title": "BitTradeが販売所でのJASMY取扱いを12/9に終了。取引所での売買は継続",
-      "impact": -8,
-      "confidence": 0.8,
-      "weight": 0.15,
+      "title": "BitTradeが販売所でのJASMY取扱い廃止を告知（12/9）。廃止の対象は販売所",
+      "impact": -6,
+      "confidence": 0.6,
+      "weight": 0.12,
       "scope": [
         "jasmyjpy"
       ],
-      "valid_until": "2027-01-04T07:08:39+09:00",
+      "valid_until": "2027-01-03T07:12:45+09:00",
       "sources": [
         {
-          "title": "【更新】【重要】取引所（BAT、ASTR、COT）・販売所（JASMY）取扱い廃止のお知らせ",
-          "url": "https://support.bittrade.co.jp/hc/ja/articles/63960436545689",
-          "published_at": "2026-12-09T15:20:00+09:00"
+          "title": "BitTrade お知らせ一覧",
+          "url": "https://support.bittrade.co.jp/hc/ja/categories/360002149873-%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+          "published_at": "2026-12-29T00:00:00+09:00"
         }
       ]
     },
     {
       "id": "exchange-bittrade-mexc-20270108",
       "category": "exchange",
-      "title": "BitTradeが1/8からMEXCとの入出金を制限。DEPの出来高はMEXCへの集中が大きく、流動性低下の懸念",
-      "impact": -20,
+      "title": "BitTradeがMEXCとの入出金制限を告知（1/8開始予定）。DEPの出来高はMEXCに約75%集中しており、流動性低下の懸念",
+      "impact": -18,
       "confidence": 0.5,
       "weight": 0.3,
       "scope": [
         "depjpy"
       ],
-      "valid_until": "2027-01-04T07:08:39+09:00",
+      "valid_until": "2027-01-03T07:12:45+09:00",
       "sources": [
         {
-          "title": "【重要】MEXCおよびその関連会社との暗号資産の入出金制限に関するお知らせ",
-          "url": "https://support.bittrade.co.jp/hc/ja/articles/65710868893465",
-          "published_at": "2026-12-25T00:00:00+09:00"
+          "title": "BitTrade お知らせ一覧",
+          "url": "https://support.bittrade.co.jp/hc/ja/categories/360002149873-%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+          "published_at": "2026-12-29T00:00:00+09:00"
         },
         {
-          "title": "DEAPCOIN 価格、チャート、DEP 仮想通貨",
-          "url": "https://www.coinlore.com/ja/coin/deapcoin",
-          "published_at": "2026-12-29T06:59:00+09:00"
+          "title": "DEAPCOIN Price: DEP/USD",
+          "url": "https://www.coingecko.com/en/coins/deapcoin",
+          "published_at": "2026-12-28T09:27:00+09:00"
         }
       ]
     },
     {
       "id": "tech-dep-range-202612",
       "category": "technical",
-      "title": "DEPは24時間で約1.9%安、30日で約8%安。24時間の出来高は約14万ドルと極めて薄い",
-      "impact": -12,
-      "confidence": 0.5,
+      "title": "DEPは約0.149円、24時間で約0.7%高の小動き。出来高は約21万ドルと薄く、急騰の兆候は見られない",
+      "impact": -4,
+      "confidence": 0.4,
       "weight": 0.3,
       "scope": [
         "depjpy"
       ],
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "sources": [
         {
-          "title": "DEAPCOIN 価格、チャート、DEP 仮想通貨",
-          "url": "https://www.coinlore.com/ja/coin/deapcoin",
-          "published_at": "2026-12-29T06:59:00+09:00"
+          "title": "DEAPcoin Price",
+          "url": "https://cryptorank.io/price/deapcoin",
+          "published_at": "2026-12-30T07:00:00+09:00"
+        },
+        {
+          "title": "DEAPCOIN Price: DEP/USD",
+          "url": "https://www.coingecko.com/en/coins/deapcoin",
+          "published_at": "2026-12-28T09:27:00+09:00"
         }
       ]
     }
@@ -475,30 +558,38 @@
   "symbols": [
     {
       "symbol": "btcjpy",
-      "score": -27,
+      "score": -26,
       "confidence": 0.55,
       "horizon_hours": 24,
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "breakdown": [
         {
-          "factor_id": "geo-us-cuba-strike-20261228",
-          "contribution": -9
-        },
-        {
           "factor_id": "macro-fed-hike-bias-202612",
-          "contribution": -7
-        },
-        {
-          "factor_id": "onchain-mtgox-transfer-20261228",
-          "contribution": -5
+          "contribution": -10
         },
         {
           "factor_id": "tech-btc-50k-202612",
+          "contribution": -7
+        },
+        {
+          "factor_id": "geo-us-cuba-strike-20261228",
+          "contribution": -5
+        },
+        {
+          "factor_id": "onchain-mtgox-transfer-20261228",
           "contribution": -4
         },
         {
           "factor_id": "geo-us-iran-hormuz-202612",
+          "contribution": -3
+        },
+        {
+          "factor_id": "macro-us-stocks-tech-20261229",
           "contribution": -2
+        },
+        {
+          "factor_id": "flows-btc-etf-202612",
+          "contribution": 5
         }
       ],
       "recommendation": {
@@ -506,22 +597,127 @@
         "block_new_sell": false,
         "max_order_multiplier": 0.7
       },
-      "reason": "米国のキューバ攻撃で一時47,644ドルまで急落後、48,600ドル台へ戻した。Mt.Goxの大口移動と利上げ観測も重し。追加攻撃の予定なしとされ下げは一服しており、買いは止めず注文量を抑える。"
+      "reason": "5万ドルを維持できず47,900ドル前後へ反落。米金利上昇と議事要旨待ちが重しだが、ETFは3営業日連続の純流入で、47,000ドル付近に支持がある。急落が濃厚とは言えず、買いは止めず注文量を抑える。"
     },
     {
       "symbol": "depjpy",
-      "score": -14,
+      "score": -9,
       "confidence": 0.4,
       "horizon_hours": 24,
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "breakdown": [
         {
           "factor_id": "exchange-bittrade-mexc-20270108",
-          "contribution": -6
+          "contribution": -5
+        },
+        {
+          "factor_id": "macro-fed-hike-bias-202612",
+          "contribution": -2
         },
         {
           "factor_id": "tech-dep-range-202612",
+          "contribution": -1
+        },
+        {
+          "factor_id": "exchange-bittrade-newyear-202612",
+          "contribution": -1
+        }
+      ],
+      "recommendation": {
+        "block_new_buy": false,
+        "block_new_sell": false,
+        "max_order_multiplier": 0.7
+      },
+      "reason": "小動きで、上昇が続いて買い戻せなくなる兆候は乏しく、売りの停止は不要。出来高が薄く、1/8からのMEXCとの入出金制限で流動性がさらに落ちる恐れがあるため、注文量は抑える。"
+    },
+    {
+      "symbol": "ethjpy",
+      "score": -25,
+      "confidence": 0.55,
+      "horizon_hours": 24,
+      "valid_until": "2026-12-31T07:12:45+09:00",
+      "breakdown": [
+        {
+          "factor_id": "macro-fed-hike-bias-202612",
+          "contribution": -9
+        },
+        {
+          "factor_id": "tech-eth-1600-202612",
+          "contribution": -6
+        },
+        {
+          "factor_id": "geo-us-cuba-strike-20261228",
           "contribution": -4
+        },
+        {
+          "factor_id": "flows-eth-etf-202612",
+          "contribution": -3
+        },
+        {
+          "factor_id": "flows-eth-bitmine-pause-202612",
+          "contribution": -2
+        },
+        {
+          "factor_id": "geo-us-iran-hormuz-202612",
+          "contribution": -1
+        }
+      ],
+      "recommendation": {
+        "block_new_buy": false,
+        "block_new_sell": false,
+        "max_order_multiplier": 0.7
+      },
+      "reason": "1,585ドルから1,530ドル台へ反落し、ETFも純流出に転じた。大口の購入停止も需給の重し。1,521ドル付近の支持は保っており、買いは止めず注文量を抑える。割り込めば下げが広がる恐れ。"
+    },
+    {
+      "symbol": "iostjpy",
+      "score": -24,
+      "confidence": 0.45,
+      "horizon_hours": 24,
+      "valid_until": "2026-12-31T07:12:45+09:00",
+      "breakdown": [
+        {
+          "factor_id": "macro-fed-hike-bias-202612",
+          "contribution": -8
+        },
+        {
+          "factor_id": "tech-iost-downtrend-202612",
+          "contribution": -8
+        },
+        {
+          "factor_id": "geo-us-cuba-strike-20261228",
+          "contribution": -4
+        },
+        {
+          "factor_id": "geo-us-iran-hormuz-202612",
+          "contribution": -2
+        },
+        {
+          "factor_id": "exchange-bittrade-newyear-202612",
+          "contribution": -2
+        }
+      ],
+      "recommendation": {
+        "block_new_buy": false,
+        "block_new_sell": false,
+        "max_order_multiplier": 0.6
+      },
+      "reason": "直近24時間は小幅高で下げ止まりの動きだが、7日・30日では下落基調。独自の買い材料は乏しく、出来高も薄いため地合い悪化時に下げやすい。買いは止めず注文量を抑える。"
+    },
+    {
+      "symbol": "jasmyjpy",
+      "score": -18,
+      "confidence": 0.45,
+      "horizon_hours": 24,
+      "valid_until": "2026-12-31T07:12:45+09:00",
+      "breakdown": [
+        {
+          "factor_id": "tech-jasmy-downtrend-202612",
+          "contribution": -8
+        },
+        {
+          "factor_id": "macro-fed-hike-bias-202612",
+          "contribution": -5
         },
         {
           "factor_id": "geo-us-cuba-strike-20261228",
@@ -530,107 +726,6 @@
         {
           "factor_id": "exchange-bittrade-newyear-202612",
           "contribution": -1
-        }
-      ],
-      "recommendation": {
-        "block_new_buy": false,
-        "block_new_sell": false,
-        "max_order_multiplier": 0.7
-      },
-      "reason": "小幅安で、上昇が続いて買い戻せなくなる兆候は乏しく、売りの停止は不要。出来高が極めて薄く、1/8からのMEXCとの入出金制限で流動性がさらに落ちる恐れがあるため、注文量は抑える。"
-    },
-    {
-      "symbol": "ethjpy",
-      "score": -25,
-      "confidence": 0.55,
-      "horizon_hours": 24,
-      "valid_until": "2026-12-30T07:08:39+09:00",
-      "breakdown": [
-        {
-          "factor_id": "geo-us-cuba-strike-20261228",
-          "contribution": -8
-        },
-        {
-          "factor_id": "macro-fed-hike-bias-202612",
-          "contribution": -7
-        },
-        {
-          "factor_id": "tech-eth-1600-202612",
-          "contribution": -6
-        },
-        {
-          "factor_id": "flows-eth-bitmine-pause-202612",
-          "contribution": -4
-        },
-        {
-          "factor_id": "geo-us-iran-hormuz-202612",
-          "contribution": -2
-        },
-        {
-          "factor_id": "flows-eth-etf-202612",
-          "contribution": 2
-        }
-      ],
-      "recommendation": {
-        "block_new_buy": false,
-        "block_new_sell": false,
-        "max_order_multiplier": 0.7
-      },
-      "reason": "1,600ドルで跳ね返され1,550ドル付近まで約3%安。BitMineの購入停止も需給の重し。ETFは2週連続の純流入で、1,536ドルと1,500ドルに支持がある。買いは止めず注文量を抑える。"
-    },
-    {
-      "symbol": "iostjpy",
-      "score": -31,
-      "confidence": 0.5,
-      "horizon_hours": 24,
-      "valid_until": "2026-12-30T07:08:39+09:00",
-      "breakdown": [
-        {
-          "factor_id": "tech-iost-downtrend-202612",
-          "contribution": -14
-        },
-        {
-          "factor_id": "geo-us-cuba-strike-20261228",
-          "contribution": -8
-        },
-        {
-          "factor_id": "macro-fed-hike-bias-202612",
-          "contribution": -6
-        },
-        {
-          "factor_id": "geo-us-iran-hormuz-202612",
-          "contribution": -2
-        },
-        {
-          "factor_id": "exchange-bittrade-newyear-202612",
-          "contribution": -1
-        }
-      ],
-      "recommendation": {
-        "block_new_buy": false,
-        "block_new_sell": false,
-        "max_order_multiplier": 0.6
-      },
-      "reason": "12/25以降の下落が続き、直近も約3%安。独自の買い材料は乏しく、出来高が薄いため地合い悪化時に下げやすい。急落が濃厚とまでは言えず買いは止めないが、注文量は抑える。"
-    },
-    {
-      "symbol": "jasmyjpy",
-      "score": -21,
-      "confidence": 0.45,
-      "horizon_hours": 24,
-      "valid_until": "2026-12-30T07:08:39+09:00",
-      "breakdown": [
-        {
-          "factor_id": "tech-jasmy-downtrend-202612",
-          "contribution": -10
-        },
-        {
-          "factor_id": "geo-us-cuba-strike-20261228",
-          "contribution": -6
-        },
-        {
-          "factor_id": "macro-fed-hike-bias-202612",
-          "contribution": -4
         },
         {
           "factor_id": "exchange-bittrade-jasmy-sales-20261209",
@@ -642,33 +737,37 @@
         "block_new_sell": false,
         "max_order_multiplier": 0.7
       },
-      "reason": "30日で約18.5%安と弱く、上昇が続いて買い戻せなくなる兆候は乏しいため、売りの停止は不要。地合いの悪化と年末の薄商いで値が振れやすいため、注文量は抑える。"
+      "reason": "24時間はほぼ横ばい、30日で約16%安と弱く、上昇が続いて買い戻せなくなる兆候は乏しいため、売りの停止は不要。年末の薄商いで値が振れやすいため、注文量は抑える。"
     },
     {
       "symbol": "xrpjpy",
       "score": -34,
       "confidence": 0.55,
       "horizon_hours": 24,
-      "valid_until": "2026-12-30T07:08:39+09:00",
+      "valid_until": "2026-12-31T07:12:45+09:00",
       "breakdown": [
         {
           "factor_id": "tech-xrp-below-1-202612",
           "contribution": -13
         },
         {
-          "factor_id": "geo-us-cuba-strike-20261228",
-          "contribution": -8
+          "factor_id": "macro-fed-hike-bias-202612",
+          "contribution": -9
         },
         {
           "factor_id": "flows-xrp-etf-202612",
-          "contribution": -6
+          "contribution": -5
         },
         {
-          "factor_id": "macro-fed-hike-bias-202612",
-          "contribution": -6
+          "factor_id": "geo-us-cuba-strike-20261228",
+          "contribution": -4
         },
         {
           "factor_id": "geo-us-iran-hormuz-202612",
+          "contribution": -2
+        },
+        {
+          "factor_id": "onchain-xrp-escrow-20270101",
           "contribution": -1
         }
       ],
@@ -677,7 +776,7 @@
         "block_new_sell": false,
         "max_order_multiplier": 0.6
       },
-      "reason": "24時間で約5%安とBTCやETHより弱く、12月のETFは過去最大の純流出。0.745〜0.755ドルの支持を割ると下げが加速する恐れ。現時点では支持の上にあり、買いは止めず注文量を抑える。"
+      "reason": "約2%安とBTCやETHより弱く、支持帯の0.744〜0.750ドルで推移。12月のETF流出も過去最大の規模。0.7355ドルを割ると下げが加速する恐れ。まだ支持の上にあり、買いは止めず注文量を抑える。"
     }
   ],
   "events": [
@@ -688,6 +787,15 @@
       "severity": "medium",
       "scope": [
         "*"
+      ]
+    },
+    {
+      "id": "xrp-escrow-20270101",
+      "name": "リップル社の10億XRPエスクロー解除",
+      "at": "2027-01-01T09:00:00+09:00",
+      "severity": "low",
+      "scope": [
+        "xrpjpy"
       ]
     },
     {
